@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles2.css" />
+    <title>ML4wrence Music</title>
+  </head>
+  <body class="linear-gradient" id="top">
+    <header>
+      <div class="left-section">
+        <a href="#top"
+          ><img
+            src="Profile-pics/IMG_20260321_074759.jpg"
+            alt="Profile Picture"
+            class="profile"
+        /></a>
+
+        <a href="#top"
+          ><h1>ML4<span>WRENCE</span></h1></a
+        >
+      </div>
+
+      <button class="menu-toggle">☰</button>
+
+      <nav class="navbar">
+        <a href="#top">Home</a>
+        <a href="#card-1">About</a>
+        <a href="#card-2">Gears</a>
+        <a href="#card-3">Presets</a>
+        <a href="#card-4">Tabs</a>
+      </nav>
+
+      <button id="playBtn">Play Music</button>
+
+      <audio id="bgMusic" loop>
+        <source src="music/THISISME_18.mp3" type="audio/mp3" />
+      </audio>
+    </header>
+
+    <!--
+    
+    <section>
+     
+      <div class="hero">
+        <h2>Welcome to ML4WRENCE</h2>
+        <p>
+          A creative space where music, design, and technology come together. Explore my projects, gear, presets, and tabs to see how I blend these passions into unique experiences.
+        </p>
+      </div>
+    </section>
+-->
+
+    <section>
+      <div class="container">     
+        <div class="card" id="card-1">
+          <img
+            src="https://cdn.pixabay.com/photo/2024/03/20/05/32/ai-generated-8644653_1280.jpg"
+            alt="Profile Picture"
+            class="profile-pic"
+          />
+          <h2>About Me</h2>
+          <p>
+            Hi, I'm ML4WRENCE — a passionate creator blending music, design, and
+            technology. I enjoy building creative projects, from web development
+            to music production, and constantly pushing my skills to the next
+            level. My goal is to turn ideas into real experiences, whether it's
+            through code, sound, or visual design.
+          </p>
+          <div class="contact">
+            <a href="https://web.facebook.com/marklawrence.gabocgacu"
+              ><img src="Socmed-icons/facebook.png" alt="facebook link"
+            /></a>
+            <a href="https://www.instagram.com/ml4wrencemusic/"
+              ><img src="Socmed-icons/instagram.png" alt="instagram link"
+            /></a>
+            <a
+              href="https://www.tiktok.com/@ml4wrencemusic?is_from_webapp=1&sender_device=pc"
+              ><img src="Socmed-icons/tiktok.png" alt="tiktok link"
+            /></a>
+            <a href="https://youtube.com/@ml4wrencemusic118?si=7R3VYuoxFHmPNgDY"
+              ><img src="Socmed-icons/youtube.png" alt="youtube link"
+            /></a>
+          </div>
+        </div>
+
+        <div class="card" id="card-2">
+          <img
+            src="https://cdn.pixabay.com/photo/2016/08/15/16/56/guitar-1595862_1280.jpg"
+            alt="Profile Picture"
+            class="profile-pic"
+          />
+          <h2>Gears I Use</h2>
+          <p>
+            These are the tools I use to create and shape my sound. From guitars
+            and audio interfaces to plugins and software, each piece of gear plays
+            a role in my workflow. I focus on getting the best tone and quality
+            while keeping my setup efficient and creative-friendly.
+          </p>
+          <div class="button">
+            <a href="#">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card" id="card-3">
+          <img
+            src="https://cdn.pixabay.com/photo/2016/03/26/14/04/marshall-1280626_1280.jpg"
+            alt="Profile Picture"
+            class="profile-pic"
+          />
+          <h2>Presets</h2>
+          <p>
+            Explore my custom-made presets designed to enhance tone, clarity, and
+            overall sound quality. These presets are crafted from my personal
+            experience in music production and are perfect for achieving a
+            polished and professional sound with ease.
+          </p>
+          <div class="button">
+            <a href="#">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card" id="card-4">
+          <img
+            src="https://cdn.pixabay.com/photo/2015/05/07/11/02/guitar-756326_1280.jpg"
+            alt="Profile Picture"
+            class="profile-pic"
+          />
+          <h2>Tabs</h2>
+          <p>
+            Check out my collection of guitar tabs, created to help you learn and
+            play your favorite songs more easily. Whether you're a beginner or an
+            experienced player, these tabs are designed to be clear, accurate, and
+            fun to follow.
+          </p>
+          <div class="button">
+            <a href="#">Learn More</a>
+          </div>
+        </div>
+    </div>     
+    </section>
+
+    <footer>
+      <p>&copy; 2026 ML4WRENCE. All rights reserved.</p>
+    </footer>
+
+    <script>
+      const playBtn = document.getElementById("playBtn");
+      const bgMusic = document.getElementById("bgMusic");
+
+      playBtn.addEventListener("click", () => {
+        if (bgMusic.paused) {
+          bgMusic.play();
+          playBtn.textContent = "Pause Music";
+        } else {
+          bgMusic.pause();
+          playBtn.textContent = "Play Music";
+        }
+      });
+
+      const menuToggle = document.querySelector(".menu-toggle");
+const navbar = document.querySelector(".navbar");
+
+menuToggle.addEventListener("click", () => {
+  navbar.classList.toggle("active");
+});
+    </script>
+  </body>
+</html>
